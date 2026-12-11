@@ -1,5 +1,6 @@
-import joblib, pandas, sklearn
-
-print(f"scikit-learn=={sklearn.__version__}")
-print(f"joblib=={joblib.__version__}")
-print(f"pandas=={pandas.__version__}")
+fastapi
+uvicorn
+pydantic
+joblib==1.4.2
+scikit-learn==1.5.1
+pandas==2.2.2
